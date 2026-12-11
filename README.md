@@ -12,7 +12,7 @@ The dataset is provided for non-commercial research and educational use, subject
 
 Before accessing, downloading, or using this dataset, users are required to read and agree to the terms specified in the following document:
 
-**[Download Data Use Agreement (PDF)](DATA_USE_AGREEMENT.pdf)**
+**[Download Data Use Agreement (PDF)](DUA.pdf)**
 
 By downloading or using this dataset, users acknowledge and agree to the following conditions:
 
